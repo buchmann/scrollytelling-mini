@@ -30,7 +30,7 @@ Damit unterscheidet sich ein Skill von zwei Nachbarkonzepten:
    aller installierten Skills. Das kostet wenig Kontext.
 2. **Anlass:** Passt eine Anfrage zur Beschreibung, wird der Text der
    `SKILL.md` in den Kontext geladen.
-3. **Ressourcen: Skripte und Referenzdateien liest der Agent erst, wenn
+3. **Ressourcen:** Skripte und Referenzdateien liest der Agent erst, wenn
    der Ablauf sie braucht. Nicht referenzierte Dateien bleiben ungelesen.
 
 Diese Stufen sind der Grund, warum Skills skalieren: 50 installierte Skills
@@ -104,10 +104,13 @@ Praktische Folgen:
 - **Lange Sessions häufen sich an.** Jede Runde schickt den bisherigen
   Verlauf erneut; deshalb ist ein neuer Chat für eine neue Geschichte
   billiger als der zwanzigste Turn im alten.
-- **Kontingente sind Interaktions-Kontingente.** Der kostenlose
-  GitHub-Copilot-Plan z. B. zählt rund 200 Chat-/Agent-Anfragen pro Monat;
-  reasoning-intensive Modelle verbrauchen davon mehr pro Anfrage ("premium
-  requests").
+- **Kontingente sind Interaktions-Kontingente.** Der Copilot-Free-Plan zählt
+  Anfragen statt Zeichen. Am Besitzer-Konto dieses Repos gemessen (Dezember
+  2026): 2.000 Vervollständigungen und 200 Chat-/Agent-Anfragen pro Monat.
+  Die offizielle Doku nennt für Free daneben bis zu 50 Premium-Anfragen und
+  stellt schrittweise auf KI-Credits um - reasoning-lastige Modelle zählen
+  dort pro Anfrage stärker. Die Zahl hängt also vom Produktstand ab;
+  nachprüfbar steht sie in den eigenen Konto-Einstellungen unter Copilot.
 - **Komprimierung ist Notbremse, nicht Plan.** Wenn der Kontext voll ist,
   fasst das Produkt den Verlauf zusammen und verliert dabei Details.
   Saubere Auslagerung und neue Chats vermeiden das.

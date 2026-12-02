@@ -46,8 +46,11 @@ zum Download bereitstellen; das python-pptx-Skript dieses Skills läuft
 dort nicht, es wäre durch eine Plugin-Anbindung (API/MCP) zu ersetzen.
 
 **Konsequenz für die Schulung:** Mit diesem Repo und VS Code sind alle
-drei oben genannten lokalen Oberflächen vollständig lauffähig - der
-Free-Plan des GitHub-Kontos genügt. Cloud- und 365-Weg sind
+drei oben genannten lokalen Oberflächen vollständig lauffähig; für
+einzelne Demo-Geschichten genügt der Free-Plan des GitHub-Kontos. Bei
+Workshops mit mehreren Durchläufen pro Teilnehmendem kann das
+Free-Kontingent (Stand unten) knapp werden - dann ein Pro-Monat-Upgrade
+einplanen. Cloud- und 365-Weg sind
 Demonstrationen für "überall dieselbe Geschichte", nicht der Übungsmodus.
 
 ## Versions- und Lizenz-Stand
@@ -57,10 +60,13 @@ Demonstrationen für "überall dieselbe Geschichte", nicht der Übungsmodus.
   Erweiterung sind nicht mehr nötig.
 - Skill-Ablage: Projekt-Skills liegen im Repo unter `.github/skills/`,
   persönliche im eigenen Konto unter `~/.copilot/skills/`. Beide Orte
-  erkennen VS Code, CLI und Cloud Agent; Claude- und Codex-Ordner
-  (`.claude/skills/`, `.agents/skills/`) werden ebenfalls mit gelesen.
+  nutzt die Copilot-Oberfläche in VS Code, CLI und Cloud Agent. Die
+  zusätzlichen Ordner `.claude/skills/` und `.agents/skills/` liest nur
+  eine Teilmenge der Session-Typen mit (Local-Sessions; die experimentelle
+  Codex-Integration findet `.github/skills/`).
   (Quelle: VS Code-Agent-Skills-Dokumentation.)
-- Free-Plan des GitHub-Kontos: rund 2.000 Vervollständigungen und 200
-  Chat-/Agent-Anfragen pro Monat, reasoning-lastige Modelle zählen als
-  Premium-Anfragen. Eine Mini-Skill-Geschichte braucht typischerweise
-  10-20 Anfragen.
+- Free-Plan: am Besitzer-Konto dieses Repos gemessen (Stand Dezember 2026)
+  2.000 Vervollständigungen und 200 Chat-/Agent-Anfragen pro Monat. Die
+  offizielle Doku nennt für Free bis zu 50 Premium-Anfragen und stellt auf
+  KI-Credits um; maßgeblich ist der Stand im eigenen Copilot-Konto. Eine
+  Mini-Skill-Geschichte braucht typischerweise 10-20 Anfragen.

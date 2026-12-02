@@ -90,7 +90,9 @@ Then produce:
 
 Then check silently (fix yourself, never show raw output): no beat over 45
 words, gate exists, beat 6 mirrors both symptoms, no brand/product name before
-the gate. The full validator works too:
+the gate. If the full scrollytelling skill is installed in the same
+skills folder, its validator works too (if it is absent, run the same
+checks directly on the text):
 `python3 ../scrollytelling/scripts/validate-story.py <folder>/story.json`.
 
 Deliver: open `deck.pptx` and the HTML file for the user (double-click works for
